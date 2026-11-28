@@ -1,0 +1,35 @@
+# ShrubLibrary Favorites - Unified iOS Sideloading Sources
+# 32 repositories from https://shrublibrary.pages.dev/#/favorites
+
+https://driftywinds.github.io/AltStore/apps.json
+https://ipa.cypwn.xyz/cypwn.json
+https://community-apps.sidestore.io/sidecommunity.json
+https://raw.githubusercontent.com/Balackburn/Apollo/refs/heads/main/apps.json
+https://xitrix.github.io/iTorrent/AltStore.json
+https://appstore.sidelix.vip/repos/altstore.php
+https://delvek.net/repo.json
+https://stikdebug.xyz/index.json
+https://madeye.github.io/gterm/altstore.json
+https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json
+https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json
+https://raw.githubusercontent.com/zoinkdoggie94/ShrubSign-iOS-App/refs/heads/main/repo.json
+https://raw.githubusercontent.com/MountainofPenguin/Altstore-Repository/main/apps.json
+https://raw.githubusercontent.com/EduAlexxis/EduAlexxis-Altstore-Repo/main/apps.json
+https://raw.githubusercontent.com/SideloadLabs/SideloasLabs-AltSource/main/apps.json
+https://raw.githubusercontent.com/VortXTV/VortX/main/altstore/source.json
+https://raw.githubusercontent.com/JordyUSA/yesnt10-Nuvio-Enhanced-sidestore/main/apps.json
+https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/altstore-repo.json
+https://repo.heyfordy.dev/apps.json
+https://raw.githubusercontent.com/DatOneFlareon/The-SEU-app-repo-for-the-gangalang/refs/heads/main/SEU.json
+https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json
+https://raw.githubusercontent.com/Decryptu/pokerecomp/main/.github/altstore/source.json
+https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json
+https://ipa.thuthuatjb.com/repo
+https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_source.json
+https://raw.githubusercontent.com/927tx/IPA-Vault/refs/heads/main/ipavaultsource.json
+https://iosvizor-source.shrubhub.workers.dev/iosvizor.json
+https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json
+https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json
+https://octavestreaming.com/apps.json
+https://raw.githubusercontent.com/ShrubHub-iOS/Shrubify/refs/heads/Master/docs/repo.json
+https://itslevii.dev/repo.json

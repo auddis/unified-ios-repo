@@ -1,0 +1,232 @@
+{
+  "updatedAt": "2026-11-28T23:55:50Z",
+  "sourcesOk": 32,
+  "sourcesTotal": 32,
+  "totalApps": 17637,
+  "sources": [
+    {
+      "name": "driftywinds' AltStore Repo",
+      "url": "https://driftywinds.github.io/AltStore/apps.json",
+      "ok": true,
+      "apps": 10,
+      "error": null
+    },
+    {
+      "name": "CyPwn IPA Library",
+      "url": "https://ipa.cypwn.xyz/cypwn.json",
+      "ok": true,
+      "apps": 210,
+      "error": null
+    },
+    {
+      "name": "SideStore Team Picks",
+      "url": "https://community-apps.sidestore.io/sidecommunity.json",
+      "ok": true,
+      "apps": 23,
+      "error": null
+    },
+    {
+      "name": "Apollo for Reddit",
+      "url": "https://raw.githubusercontent.com/Balackburn/Apollo/refs/heads/main/apps.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "iTorrent Source",
+      "url": "https://xitrix.github.io/iTorrent/AltStore.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "Sidelix App Store",
+      "url": "https://appstore.sidelix.vip/repos/altstore.php",
+      "ok": true,
+      "apps": 222,
+      "error": null
+    },
+    {
+      "name": "DELvEK.NET",
+      "url": "https://delvek.net/repo.json",
+      "ok": true,
+      "apps": 4412,
+      "error": null
+    },
+    {
+      "name": "StikDebug Source",
+      "url": "https://stikdebug.xyz/index.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "gterm",
+      "url": "https://madeye.github.io/gterm/altstore.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "Build Store",
+      "url": "https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json",
+      "ok": true,
+      "apps": 0,
+      "error": null
+    },
+    {
+      "name": "AltGallery",
+      "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
+      "ok": true,
+      "apps": 115,
+      "error": null
+    },
+    {
+      "name": "ShrubSign Repository",
+      "url": "https://raw.githubusercontent.com/zoinkdoggie94/ShrubSign-iOS-App/refs/heads/main/repo.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "YouMod Repo",
+      "url": "https://raw.githubusercontent.com/MountainofPenguin/Altstore-Repository/main/apps.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "EduAlexxis Apps",
+      "url": "https://raw.githubusercontent.com/EduAlexxis/EduAlexxis-Altstore-Repo/main/apps.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "SideloadLabs Repo",
+      "url": "https://raw.githubusercontent.com/SideloadLabs/SideloasLabs-AltSource/main/apps.json",
+      "ok": true,
+      "apps": 2,
+      "error": null
+    },
+    {
+      "name": "VortX",
+      "url": "https://raw.githubusercontent.com/VortXTV/VortX/main/altstore/source.json",
+      "ok": true,
+      "apps": 2,
+      "error": null
+    },
+    {
+      "name": "Nuvio Enhanced Repo",
+      "url": "https://raw.githubusercontent.com/JordyUSA/yesnt10-Nuvio-Enhanced-sidestore/main/apps.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "DanielTheManiel's Repo",
+      "url": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/altstore-repo.json",
+      "ok": true,
+      "apps": 10,
+      "error": null
+    },
+    {
+      "name": "🍻 » Bitte ein Git! Repo 🗿",
+      "url": "https://repo.heyfordy.dev/apps.json",
+      "ok": true,
+      "apps": 8,
+      "error": null
+    },
+    {
+      "name": "SEU repository",
+      "url": "https://raw.githubusercontent.com/DatOneFlareon/The-SEU-app-repo-for-the-gangalang/refs/heads/main/SEU.json",
+      "ok": true,
+      "apps": 28,
+      "error": null
+    },
+    {
+      "name": "Altmaker by RipeStore",
+      "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
+      "ok": true,
+      "apps": 444,
+      "error": null
+    },
+    {
+      "name": "pokerecomp",
+      "url": "https://raw.githubusercontent.com/Decryptu/pokerecomp/main/.github/altstore/source.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "YouProEXTRA",
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json",
+      "ok": true,
+      "apps": 5,
+      "error": null
+    },
+    {
+      "name": "TTJB IPA Repo",
+      "url": "https://ipa.thuthuatjb.com/repo",
+      "ok": true,
+      "apps": 10495,
+      "error": null
+    },
+    {
+      "name": "IPALibrary Source",
+      "url": "https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_source.json",
+      "ok": true,
+      "apps": 834,
+      "error": null
+    },
+    {
+      "name": "IPA Vault",
+      "url": "https://raw.githubusercontent.com/927tx/IPA-Vault/refs/heads/main/ipavaultsource.json",
+      "ok": true,
+      "apps": 81,
+      "error": null
+    },
+    {
+      "name": "Shrubbery's iOSVIZOR Source",
+      "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
+      "ok": true,
+      "apps": 2949,
+      "error": null
+    },
+    {
+      "name": "Shrubbery's IPAOMTK Source",
+      "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
+      "ok": true,
+      "apps": 10890,
+      "error": null
+    },
+    {
+      "name": "Moe's App Hub — Shrubbery",
+      "url": "https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json",
+      "ok": true,
+      "apps": 238,
+      "error": null
+    },
+    {
+      "name": "Octave",
+      "url": "https://octavestreaming.com/apps.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "Shrubify",
+      "url": "https://raw.githubusercontent.com/ShrubHub-iOS/Shrubify/refs/heads/Master/docs/repo.json",
+      "ok": true,
+      "apps": 1,
+      "error": null
+    },
+    {
+      "name": "itslevii",
+      "url": "https://itslevii.dev/repo.json",
+      "ok": true,
+      "apps": 6,
+      "error": null
+    }
+  ]
+}
