@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T23:37:50Z",
+  "updatedAt": "2026-11-30T05:46:44Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 17783,
+  "totalApps": 17794,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 445,
+      "apps": 444,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 10981,
+      "apps": 10992,
       "error": null
     },
     {
