@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T18:06:18Z",
-  "sourcesOk": 32,
+  "updatedAt": "2026-12-01T13:50:43Z",
+  "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 17812,
+  "totalApps": 16033,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -47,11 +47,11 @@
       "error": null
     },
     {
-      "name": "DELvEK.NET",
+      "name": "https://delvek.net/repo.json",
       "url": "https://delvek.net/repo.json",
-      "ok": true,
-      "apps": 4423,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://delvek.net/repo.json: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "StikDebug Source",
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 115,
+      "apps": 116,
       "error": null
     },
     {
@@ -141,7 +141,7 @@
       "name": "SEU repository",
       "url": "https://raw.githubusercontent.com/DatOneFlareon/The-SEU-app-repo-for-the-gangalang/refs/heads/main/SEU.json",
       "ok": true,
-      "apps": 28,
+      "apps": 29,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11010,
+      "apps": 11015,
       "error": null
     },
     {
