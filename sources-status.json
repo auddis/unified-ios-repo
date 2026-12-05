@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T00:32:01Z",
+  "updatedAt": "2026-12-05T15:04:00Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 17922,
+  "totalApps": 17934,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 210,
+      "apps": 209,
       "error": null
     },
     {
@@ -190,14 +190,14 @@
       "name": "Shrubbery's iOSVIZOR Source",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
       "ok": true,
-      "apps": 2995,
+      "apps": 3000,
       "error": null
     },
     {
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11072,
+      "apps": 11083,
       "error": null
     },
     {
