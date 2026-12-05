@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T12:34:13Z",
+  "updatedAt": "2026-12-05T00:32:01Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 17900,
+  "totalApps": 17922,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -50,7 +50,7 @@
       "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
       "ok": true,
-      "apps": 4483,
+      "apps": 4492,
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 444,
+      "apps": 443,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11057,
+      "apps": 11072,
       "error": null
     },
     {
