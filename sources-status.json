@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T05:26:13Z",
+  "updatedAt": "2026-12-06T15:04:35Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 17948,
+  "totalApps": 17957,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 117,
+      "apps": 118,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11096,
+      "apps": 11104,
       "error": null
     },
     {
