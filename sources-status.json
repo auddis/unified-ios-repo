@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T18:12:36Z",
+  "updatedAt": "2026-12-08T09:29:21Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18007,
+  "totalApps": 18038,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -50,7 +50,7 @@
       "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
       "ok": true,
-      "apps": 4545,
+      "apps": 4564,
       "error": null
     },
     {
@@ -190,14 +190,14 @@
       "name": "Shrubbery's iOSVIZOR Source",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
       "ok": true,
-      "apps": 3000,
+      "apps": 3013,
       "error": null
     },
     {
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11135,
+      "apps": 11146,
       "error": null
     },
     {
