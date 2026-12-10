@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T09:07:58Z",
-  "sourcesOk": 31,
+  "updatedAt": "2026-12-10T02:11:22Z",
+  "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18063,
+  "totalApps": 18078,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 443,
+      "apps": 444,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11169,
+      "apps": 11182,
       "error": null
     },
     {
@@ -208,11 +208,11 @@
       "error": null
     },
     {
-      "name": "https://octavestreaming.com/apps.json",
+      "name": "Octave",
       "url": "https://octavestreaming.com/apps.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://octavestreaming.com/apps.json: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "apps": 1,
+      "error": null
     },
     {
       "name": "Shrubify",
