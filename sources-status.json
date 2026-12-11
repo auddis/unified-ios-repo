@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T21:51:27Z",
+  "updatedAt": "2026-12-11T13:17:23Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18093,
+  "totalApps": 18124,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -50,7 +50,7 @@
       "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
       "ok": true,
-      "apps": 4564,
+      "apps": 4607,
       "error": null
     },
     {
@@ -190,14 +190,14 @@
       "name": "Shrubbery's iOSVIZOR Source",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
       "ok": true,
-      "apps": 3013,
+      "apps": 3030,
       "error": null
     },
     {
       "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "ok": true,
-      "apps": 11195,
+      "apps": 11207,
       "error": null
     },
     {
