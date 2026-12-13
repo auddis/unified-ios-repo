@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T09:04:49Z",
+  "updatedAt": "2026-12-13T03:45:34Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18134,
+  "totalApps": 18147,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -50,7 +50,7 @@
       "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
       "ok": true,
-      "apps": 4607,
+      "apps": 4627,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 128,
+      "apps": 130,
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 444,
+      "apps": 443,
       "error": null
     },
     {
@@ -162,7 +162,7 @@
       "name": "YouProEXTRA",
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json",
       "ok": true,
-      "apps": 5,
+      "apps": 6,
       "error": null
     },
     {
