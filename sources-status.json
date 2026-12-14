@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T20:46:54Z",
-  "sourcesOk": 32,
+  "updatedAt": "2026-12-14T12:02:01Z",
+  "sourcesOk": 30,
   "sourcesTotal": 32,
-  "totalApps": 18146,
+  "totalApps": 15385,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -47,11 +47,11 @@
       "error": null
     },
     {
-      "name": "DELvEK.NET",
+      "name": "https://delvek.net/repo.json",
       "url": "https://delvek.net/repo.json",
-      "ok": true,
-      "apps": 4627,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://delvek.net/repo.json: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "StikDebug Source",
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 130,
+      "apps": 131,
       "error": null
     },
     {
@@ -166,11 +166,11 @@
       "error": null
     },
     {
-      "name": "TTJB IPA Repo",
+      "name": "https://ipa.thuthuatjb.com/repo",
       "url": "https://ipa.thuthuatjb.com/repo",
-      "ok": true,
-      "apps": 10495,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://ipa.thuthuatjb.com/repo: <urlopen error timed out>"
     },
     {
       "name": "IPALibrary Source",
@@ -190,7 +190,7 @@
       "name": "Shrubbery's iOSVIZOR Source",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
       "ok": true,
-      "apps": 3030,
+      "apps": 3036,
       "error": null
     },
     {
