@@ -33,3 +33,5 @@ https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json
 https://octavestreaming.com/apps.json
 https://raw.githubusercontent.com/ShrubHub-iOS/Shrubify/refs/heads/Master/docs/repo.json
 https://itslevii.dev/repo.json
+
+https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json
