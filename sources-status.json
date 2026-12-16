@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T08:20:49Z",
-  "sourcesOk": 31,
+  "updatedAt": "2026-12-16T20:41:43Z",
+  "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 16276,
+  "totalApps": 18150,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -47,11 +47,11 @@
       "error": null
     },
     {
-      "name": "https://delvek.net/repo.json",
+      "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://delvek.net/repo.json: <urlopen error [Errno 101] Network is unreachable>"
+      "ok": true,
+      "apps": 4627,
+      "error": null
     },
     {
       "name": "StikDebug Source",
