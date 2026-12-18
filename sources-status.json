@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T03:40:01Z",
+  "updatedAt": "2026-12-18T11:53:33Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18077,
+  "totalApps": 18100,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -43,7 +43,7 @@
       "name": "Sidelix App Store",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
       "ok": true,
-      "apps": 258,
+      "apps": 280,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 139,
+      "apps": 140,
       "error": null
     },
     {
