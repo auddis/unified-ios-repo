@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T21:32:10Z",
-  "sourcesOk": 30,
+  "updatedAt": "2026-12-19T03:36:05Z",
+  "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 16225,
+  "totalApps": 18099,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -47,11 +47,11 @@
       "error": null
     },
     {
-      "name": "https://delvek.net/repo.json",
+      "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://delvek.net/repo.json: <urlopen error [Errno 101] Network is unreachable>"
+      "ok": true,
+      "apps": 4627,
+      "error": null
     },
     {
       "name": "StikDebug Source",
