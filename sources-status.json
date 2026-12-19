@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T03:36:05Z",
+  "updatedAt": "2026-12-19T11:23:19Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18099,
+  "totalApps": 18106,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 140,
+      "apps": 143,
       "error": null
     },
     {
@@ -204,7 +204,7 @@
       "name": "Moe's App Hub — Shrubbery",
       "url": "https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json",
       "ok": true,
-      "apps": 238,
+      "apps": 242,
       "error": null
     },
     {
