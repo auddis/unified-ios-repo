@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T16:25:53Z",
+  "updatedAt": "2026-12-19T20:48:13Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18105,
+  "totalApps": 18106,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
