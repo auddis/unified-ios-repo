@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T04:29:36Z",
+  "updatedAt": "2026-12-23T12:59:18Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18157,
+  "totalApps": 18156,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 443,
+      "apps": 442,
       "error": null
     },
     {
