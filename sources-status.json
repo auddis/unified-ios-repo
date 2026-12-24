@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:06:12Z",
+  "updatedAt": "2026-12-24T22:25:41Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
   "totalApps": 18153,
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 210,
+      "apps": 209,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 144,
+      "apps": 145,
       "error": null
     },
     {
