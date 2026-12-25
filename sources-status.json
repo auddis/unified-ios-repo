@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T12:58:55Z",
-  "sourcesOk": 29,
+  "updatedAt": "2026-12-25T22:24:25Z",
+  "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 15970,
+  "totalApps": 18167,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -40,18 +40,18 @@
       "error": null
     },
     {
-      "name": "https://appstore.sidelix.vip/repos/altstore.php",
+      "name": "Sidelix App Store",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://appstore.sidelix.vip/repos/altstore.php: HTTP Error 520: <none>"
+      "ok": true,
+      "apps": 320,
+      "error": null
     },
     {
-      "name": "https://delvek.net/repo.json",
+      "name": "DELvEK.NET",
       "url": "https://delvek.net/repo.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://delvek.net/repo.json: <urlopen error [Errno 101] Network is unreachable>"
+      "ok": true,
+      "apps": 4641,
+      "error": null
     },
     {
       "name": "StikDebug Source",
