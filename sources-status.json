@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T22:25:41Z",
+  "updatedAt": "2026-12-25T04:16:56Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18153,
+  "totalApps": 18165,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -169,7 +169,7 @@
       "name": "TTJB IPA Repo",
       "url": "https://ipa.thuthuatjb.com/repo",
       "ok": true,
-      "apps": 10495,
+      "apps": 11108,
       "error": null
     },
     {
