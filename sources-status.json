@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T04:16:56Z",
-  "sourcesOk": 31,
+  "updatedAt": "2026-12-25T12:58:55Z",
+  "sourcesOk": 29,
   "sourcesTotal": 32,
-  "totalApps": 18165,
+  "totalApps": 15970,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -40,18 +40,18 @@
       "error": null
     },
     {
-      "name": "Sidelix App Store",
+      "name": "https://appstore.sidelix.vip/repos/altstore.php",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
-      "ok": true,
-      "apps": 320,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://appstore.sidelix.vip/repos/altstore.php: HTTP Error 520: <none>"
     },
     {
-      "name": "DELvEK.NET",
+      "name": "https://delvek.net/repo.json",
       "url": "https://delvek.net/repo.json",
-      "ok": true,
-      "apps": 4641,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://delvek.net/repo.json: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "StikDebug Source",
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 145,
+      "apps": 146,
       "error": null
     },
     {
