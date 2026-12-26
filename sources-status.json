@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T12:17:48Z",
+  "updatedAt": "2026-12-26T21:18:15Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18168,
+  "totalApps": 18181,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -43,7 +43,7 @@
       "name": "Sidelix App Store",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
       "ok": true,
-      "apps": 320,
+      "apps": 334,
       "error": null
     },
     {
