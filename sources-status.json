@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T04:15:26Z",
-  "sourcesOk": 25,
+  "updatedAt": "2026-12-26T12:17:48Z",
+  "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 17768,
+  "totalApps": 18168,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -68,11 +68,11 @@
       "error": null
     },
     {
-      "name": "https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json",
+      "name": "Build Store",
       "url": "https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json",
-      "ok": false,
+      "ok": true,
       "apps": 0,
-      "error": "Failed to fetch https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json: HTTP Error 503: Backend.max_conn reached"
+      "error": null
     },
     {
       "name": "AltGallery",
@@ -82,11 +82,11 @@
       "error": null
     },
     {
-      "name": "https://raw.githubusercontent.com/zoinkdoggie94/ShrubSign-iOS-App/refs/heads/main/repo.json",
+      "name": "ShrubSign Repository",
       "url": "https://raw.githubusercontent.com/zoinkdoggie94/ShrubSign-iOS-App/refs/heads/main/repo.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://raw.githubusercontent.com/zoinkdoggie94/ShrubSign-iOS-App/refs/heads/main/repo.json: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "apps": 1,
+      "error": null
     },
     {
       "name": "YouMod Repo",
@@ -145,25 +145,25 @@
       "error": null
     },
     {
-      "name": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
+      "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "apps": 442,
+      "error": null
     },
     {
-      "name": "https://raw.githubusercontent.com/Decryptu/pokerecomp/main/.github/altstore/source.json",
+      "name": "pokerecomp",
       "url": "https://raw.githubusercontent.com/Decryptu/pokerecomp/main/.github/altstore/source.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://raw.githubusercontent.com/Decryptu/pokerecomp/main/.github/altstore/source.json: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "apps": 1,
+      "error": null
     },
     {
-      "name": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json",
+      "name": "YouProEXTRA",
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "apps": 6,
+      "error": null
     },
     {
       "name": "TTJB IPA Repo",
@@ -190,7 +190,7 @@
       "name": "Shrubbery's iOSVIZOR Source",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
       "ok": true,
-      "apps": 3039,
+      "apps": 3043,
       "error": null
     },
     {
@@ -215,11 +215,11 @@
       "error": "Failed to fetch https://octavestreaming.com/apps.json: Expecting value: line 1 column 1 (char 0)"
     },
     {
-      "name": "https://raw.githubusercontent.com/ShrubHub-iOS/Shrubify/refs/heads/Master/docs/repo.json",
+      "name": "Shrubify",
       "url": "https://raw.githubusercontent.com/ShrubHub-iOS/Shrubify/refs/heads/Master/docs/repo.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://raw.githubusercontent.com/ShrubHub-iOS/Shrubify/refs/heads/Master/docs/repo.json: HTTP Error 503: Backend.max_conn reached"
+      "ok": true,
+      "apps": 1,
+      "error": null
     },
     {
       "name": "itslevii",
