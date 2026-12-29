@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T15:24:05Z",
+  "updatedAt": "2026-12-29T01:25:53Z",
   "sourcesOk": 31,
   "sourcesTotal": 32,
-  "totalApps": 18189,
+  "totalApps": 17860,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -40,11 +40,11 @@
       "error": null
     },
     {
-      "name": "Sidelix App Store",
+      "name": "https://appstore.sidelix.vip/repos/altstore.php",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
-      "ok": true,
-      "apps": 340,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://appstore.sidelix.vip/repos/altstore.php: HTTP Error 520: <none>"
     },
     {
       "name": "DELvEK.NET",
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 442,
+      "apps": 443,
       "error": null
     },
     {
@@ -208,11 +208,11 @@
       "error": null
     },
     {
-      "name": "https://octavestreaming.com/apps.json",
+      "name": "Octave",
       "url": "https://octavestreaming.com/apps.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://octavestreaming.com/apps.json: Expecting value: line 1 column 1 (char 0)"
+      "ok": true,
+      "apps": 1,
+      "error": null
     },
     {
       "name": "Shrubify",
