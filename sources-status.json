@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T14:25:49Z",
+  "updatedAt": "2026-12-29T22:59:25Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18192,
+  "totalApps": 18210,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -43,7 +43,7 @@
       "name": "Sidelix App Store",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
       "ok": true,
-      "apps": 341,
+      "apps": 358,
       "error": null
     },
     {
