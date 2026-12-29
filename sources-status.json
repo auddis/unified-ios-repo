@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T01:25:53Z",
-  "sourcesOk": 31,
+  "updatedAt": "2026-12-29T14:25:49Z",
+  "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 17860,
+  "totalApps": 18192,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 210,
+      "apps": 209,
       "error": null
     },
     {
@@ -40,11 +40,11 @@
       "error": null
     },
     {
-      "name": "https://appstore.sidelix.vip/repos/altstore.php",
+      "name": "Sidelix App Store",
       "url": "https://appstore.sidelix.vip/repos/altstore.php",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://appstore.sidelix.vip/repos/altstore.php: HTTP Error 520: <none>"
+      "ok": true,
+      "apps": 341,
+      "error": null
     },
     {
       "name": "DELvEK.NET",
