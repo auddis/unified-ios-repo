@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T13:33:21Z",
+  "updatedAt": "2026-12-30T23:59:11Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18210,
+  "totalApps": 18212,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 148,
+      "apps": 151,
       "error": null
     },
     {
