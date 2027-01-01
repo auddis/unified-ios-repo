@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T05:00:02Z",
-  "sourcesOk": 32,
+  "updatedAt": "2027-01-01T14:22:58Z",
+  "sourcesOk": 30,
   "sourcesTotal": 32,
-  "totalApps": 18210,
+  "totalApps": 5156,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "name": "AltGallery",
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "ok": true,
-      "apps": 151,
+      "apps": 155,
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 443,
+      "apps": 446,
       "error": null
     },
     {
@@ -187,18 +187,18 @@
       "error": null
     },
     {
-      "name": "Shrubbery's iOSVIZOR Source",
+      "name": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
-      "ok": true,
-      "apps": 3043,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://iosvizor-source.shrubhub.workers.dev/iosvizor.json: HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "Shrubbery's IPAOMTK Source",
+      "name": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
-      "ok": true,
-      "apps": 11129,
-      "error": null
+      "ok": false,
+      "apps": 0,
+      "error": "Failed to fetch https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Moe's App Hub — Shrubbery",
