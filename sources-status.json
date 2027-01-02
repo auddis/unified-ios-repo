@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T23:09:47Z",
-  "sourcesOk": 30,
+  "updatedAt": "2027-01-02T04:33:35Z",
+  "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 5227,
+  "totalApps": 18304,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 209,
+      "apps": 210,
       "error": null
     },
     {
@@ -187,18 +187,18 @@
       "error": null
     },
     {
-      "name": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
+      "name": "Shrubbery's iOSVIZOR Source",
       "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://iosvizor-source.shrubhub.workers.dev/iosvizor.json: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "apps": 3066,
+      "error": null
     },
     {
-      "name": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
+      "name": "Shrubbery's IPAOMTK Source",
       "url": "https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json",
-      "ok": false,
-      "apps": 0,
-      "error": "Failed to fetch https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "apps": 11129,
+      "error": null
     },
     {
       "name": "Moe's App Hub — Shrubbery",
