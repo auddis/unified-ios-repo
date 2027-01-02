@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T04:33:35Z",
+  "updatedAt": "2027-01-02T12:54:53Z",
   "sourcesOk": 32,
   "sourcesTotal": 32,
-  "totalApps": 18304,
+  "totalApps": 18388,
   "sources": [
     {
       "name": "driftywinds' AltStore Repo",
@@ -15,7 +15,7 @@
       "name": "CyPwn IPA Library",
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps": 210,
+      "apps": 209,
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "name": "Altmaker by RipeStore",
       "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
       "ok": true,
-      "apps": 516,
+      "apps": 601,
       "error": null
     },
     {
@@ -204,7 +204,7 @@
       "name": "Moe's App Hub — Shrubbery",
       "url": "https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json",
       "ok": true,
-      "apps": 244,
+      "apps": 247,
       "error": null
     },
     {
